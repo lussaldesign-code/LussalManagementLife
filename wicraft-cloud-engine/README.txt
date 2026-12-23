@@ -1,0 +1,1 @@
+WICRAFT V11.0.5 read-only cloud probe. Render Docker root: wicraft-cloud-engine. Set ALSTORE_RESOURCES_URL (full HTTPS resources endpoint), ALSTORE_API_KEY and PROBE_TOKEN in hosting secrets. Health: /health. Status: GET /status with Authorization: Bearer PROBE_TOKEN. Never commit secrets. No cache or write operations.
